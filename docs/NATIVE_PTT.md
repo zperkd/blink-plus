@@ -8,7 +8,7 @@ From 1.1.0 the [Blink Plus camera card and sidebar page](DASHBOARD.md) include H
 
 After installing Blink Plus and restarting HA, open Settings > Dashboards > Resources. Advanced mode may be needed to show Resources.
 
-Add /blink_plus/frontend/blink-plus-ptt.js?v=1.5.0 as a JavaScript module. Refresh the dashboard after adding or updating the resource.
+Add /blink_plus/frontend/blink-plus-ptt.js?v=1.6.0 as a JavaScript module. Refresh the dashboard after adding or updating the resource.
 
 ## Place it over live video
 

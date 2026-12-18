@@ -6,7 +6,7 @@ Native Blink live video and audio, dashboard push-to-talk, local recording, clou
 
 [Installation](#installation) | [Dashboard page and card](docs/DASHBOARD.md) | [Options](docs/CONFIGURATION.md) | [HA push-to-talk](docs/NATIVE_PTT.md) | [Talk API](docs/TWO_WAY_TALK.md) | [How it works](docs/ARCHITECTURE.md) | [Test results](docs/VALIDATION.md) | [Changelog](CHANGELOG.md)
 
-**Current release: v1.5.0.** Requires Home Assistant 2026.11.0 or newer and a Blink account. This independent project uses unofficial Blink cloud APIs and is not affiliated with Amazon or Blink.
+**Current release: v1.6.0.** Requires Home Assistant 2026.11.0 or newer and a Blink account. This independent project uses unofficial Blink cloud APIs and is not affiliated with Amazon or Blink.
 
 Live view and cloud browsing are enabled by default. A camera starts streaming when a player connects. Snapshot, recording, motion, arming, and enabled pan/tilt controls can operate your cameras; setup does not automatically arm the system or start recordings. Battery cameras still need to wake and contact Blink's cloud.
 
@@ -34,6 +34,11 @@ Live view and cloud browsing are enabled by default. A camera starts streaming w
 
 > **A note on translations:** English is the original text. The German, French, Italian and Spanish translations are machine-assisted and may not be 100% accurate or natural. If you notice a wording that is wrong, awkward or missing, please [open an issue](https://github.com/zperkd/blink-plus/issues) and it will be corrected.
 - Login renewal that retries through a Blink outage and asks you to sign in again only when Blink refuses the stored token. Your password and verification code are never stored.
+
+## New in 1.6.0
+
+- **Live view stills.** While a live view is open, the camera image is a frame of the live view instead of Blink's last stored still, so dashboards, `camera.snapshot`, image analysis and wall displays see the live scene. The image never starts a live view on its own. Contributed by Sebastian Kornehl ([@skornehl](https://github.com/skornehl)).
+- **Cameras removed from Blink are removed from Home Assistant.** A camera or Blink system you remove in the Blink app disappears from Home Assistant and from the Blink Plus page the next time Blink Plus starts (restart or reload); a device the account no longer has can also be deleted from its device page. Nothing is removed when Blink's answer is incomplete ([#13](https://github.com/zperkd/blink-plus/issues/13)). Contributed by Sebastian Kornehl ([@skornehl](https://github.com/skornehl)).
 
 ## New in 1.5.0
 
